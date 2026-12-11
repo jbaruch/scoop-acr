@@ -1,13 +1,26 @@
 {
-    "version": "0.12.0",
+    "version": "0.13.1",
     "description": "Install and realize agent-context packages in Git projects.",
     "homepage": "https://github.com/jbaruch/agentic-context-registry",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.12.0/acr-windows-amd64.zip",
-            "hash": "228cb7e4e7fac766c568296922dd36e40b0639324fdba053a34488344819e248"
+            "url": "https://github.com/jbaruch/agentic-context-registry/releases/download/v0.13.1/acr-windows-amd64.zip",
+            "hash": "bbc2e9ac7694cd0962133affbc4b92033766aa20f620d4277d4660578b7a5d4d"
         }
     },
-    "bin": "acr.exe"
+    "bin": "acr.exe",
+    "checkver": {
+        "github": "https://github.com/jbaruch/agentic-context-registry"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/jbaruch/agentic-context-registry/releases/download/v$version/acr-windows-amd64.zip",
+                "hash": {
+                    "url": "$baseurl/checksums.txt"
+                }
+            }
+        }
+    }
 }
